@@ -60,7 +60,7 @@ const HABILIDADES = [
       "Cabeamento de Redes",
       "Atendimento Helpdesk",
       "Windows & Linux",
-    ]
+    ],
   },
   {
     grupo: "Ferramentas",
@@ -80,9 +80,9 @@ function ListaDeProjetos() {
       <Projeto
         name="Laboratório SOC com Wazuh SIEM"
         descricao="Laboratório SOC com três VMs (Kali Linux, Ubuntu Server e Wazuh) para simulação e detecção de ataques brute force SSH. Implementei monitoramento centralizado de logs, correlação de eventos e resposta automatizada com bloqueio do IP atacante via iptables por 180 segundos."
-       img="/imgs/wazuh-soc.png"
-       tags={["Wazuh", "SIEM", "Blue Team", "Active Response", "Linux"]}
-       github="https://github.com/jfonsecaedu/soc-home-lab-wazuh"
+        img="/imgs/wazuh-soc.png"
+        tags={["Wazuh", "SIEM", "Blue Team", "Active Response", "Linux"]}
+        github="https://github.com/jfonsecaedu/soc-home-lab-wazuh"
       />
       <Projeto
         name="Classificador com SVM (Amadey)"
@@ -169,15 +169,20 @@ function Projeto({ name, descricao, img, tags = [], github, demo }) {
 }
 
 function Certificado({ name, emissor, data, img, link }) {
-  const [imgOk, setImgOk] = useState(Boolean(img))
-  const Wrapper = link ? 'a' : 'div'
-  const extra = link ? { href: link, target: '_blank', rel: 'noreferrer' } : {}
+  const [imgOk, setImgOk] = useState(Boolean(img));
+  const Wrapper = link ? "a" : "div";
+  const extra = link ? { href: link, target: "_blank", rel: "noreferrer" } : {};
 
   return (
     <Wrapper className="cert reveal" {...extra}>
       <div className="cert-badge">
         {imgOk ? (
-          <img src={img} alt={name} loading="lazy" onError={() => setImgOk(false)} />
+          <img
+            src={img}
+            alt={name}
+            loading="lazy"
+            onError={() => setImgOk(false)}
+          />
         ) : (
           <ShieldIcon size={32} />
         )}
@@ -189,7 +194,7 @@ function Certificado({ name, emissor, data, img, link }) {
       </div>
       {link && <span className="cert-seta">↗</span>}
     </Wrapper>
-  )
+  );
 }
 
 function Secao({ id, titulo, children }) {
@@ -369,7 +374,7 @@ export default function App() {
               img="/imgs/nse2.png"
               link="https://www.credly.com/badges/fd6e322d-1ed8-4634-8d65-317217e7bb7f/public_url"
             />
-            
+
             <Certificado
               name="Fortinet NSE 3"
               emissor="Fortinet"
@@ -385,6 +390,12 @@ export default function App() {
               data="Setembro/2026"
             />
 
+            <Certificado
+              name="Unifying Endpoint Access, Data Security, and Threat Response r03"
+              emissor="Fortinet"
+              img="/imgs/fortinet.webp"
+              data="Novembro/2026"
+            />
           </div>
         </Secao>
 
