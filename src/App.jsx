@@ -360,6 +360,14 @@ export default function App() {
         <Secao id="certificados" titulo="Certificados">
           <div className="certs-grid">
             <Certificado
+              name="Introduction to Cybersecurity"
+              emissor="Cisco Networking Academy"
+              data="Dezembro/2026"
+              img="/imgs/cisco-introduction-to-cybersecurity.png"
+              link="https://www.credly.com/badges/1b8f17af-111b-407e-b0c1-4b0d55b2b947/public_url"
+            />
+
+            <Certificado
               name="Fortinet NSE 1"
               emissor="Fortinet"
               data="Outubro/2026"
@@ -395,6 +403,13 @@ export default function App() {
               emissor="Fortinet"
               img="/imgs/fortinet.webp"
               data="Novembro/2026"
+            />
+
+            <Certificado
+              name="Deploying Security Strategies for the Modern Network r05"
+              emissor="Fortinet"
+              img="/imgs/fortinet.webp"
+              data="Dezembro/2026"
             />
           </div>
         </Secao>
