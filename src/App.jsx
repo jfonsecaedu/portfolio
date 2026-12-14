@@ -78,6 +78,13 @@ function ListaDeProjetos() {
   return (
     <>
       <Projeto
+        name="Perícia Forense Digital (Data Carving)"
+        descricao="Análise comparativa de quatro ferramentas de recuperação forense de dados (Foremost, Scalpel, MagicRescue e Dejavu Forensics), envolvendo aquisição bit a bit, validação por hashes MD5 e SHA-256 e análise de evidências. Recuperação de até 100% da base MSG segundo o relatório experimental."
+        img="/imgs/forensics-project.png"
+        tags={["Digital Forensics", "DFIR", "Data Carving", "Linux"]}
+        github="https://github.com/jfonsecaedu/digital-forensics-data-carving"
+      />
+      <Projeto
         name="Laboratório SOC com Wazuh SIEM"
         descricao="Laboratório SOC com três VMs (Kali Linux, Ubuntu Server e Wazuh) para simulação e detecção de ataques brute force SSH. Implementei monitoramento centralizado de logs, correlação de eventos e resposta automatizada com bloqueio do IP atacante via iptables por 180 segundos."
         img="/imgs/wazuh-soc.png"
